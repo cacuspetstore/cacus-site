@@ -23,6 +23,9 @@ header{display:flex;align-items:center;justify-content:space-between;gap:16px;pa
 .btn{display:inline-flex;align-items:center;gap:8px;padding:.7em 1.15em;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:.95rem;font-family:var(--f-body)}
 .btn-solid{background:var(--teal);color:var(--on-accent)}.btn-solid:hover{background:var(--teal-deep)}
 .btn-line{border-color:var(--line);color:var(--ink);background:var(--surface)}.btn-line:hover{border-color:var(--teal)}
+/* ValorPrimeiro #VP6: "Entrar" e "Criar conta" lado a lado até 360 px (o Blog e o nome saem nas telas estreitas) */
+@media (max-width:560px){.nav .nav-blog{display:none}}
+@media (max-width:420px){.brand-txt{display:none}.nav{gap:8px}.nav .btn{padding:.6em .95em}}
 .blog-hero{padding:32px 0 8px}.blog-hero h1{font:800 clamp(2rem,5vw,3rem)/1.1 var(--f-display);margin:0 0 8px}.blog-hero p{color:var(--muted);margin:0;max-width:60ch}
 .eyebrow{display:inline-block;font:600 .8rem/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--teal-deep);background:var(--teal-soft);padding:.45em .8em;border-radius:999px}
 .eyebrow.coral{color:#b3412f;background:var(--coral-soft)}
