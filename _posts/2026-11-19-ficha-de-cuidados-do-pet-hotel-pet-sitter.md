@@ -36,6 +36,8 @@ No Cacus Care, a Ficha de cuidados fica junto da carteirinha digital do pet, com
 
 > **A carteirinha do Cacus Pet Care é grátis.** [Crie a carteirinha do seu pet](https://app.cacuspet.com.br/login?utm_source=blog&utm_medium=artigo&utm_campaign=ficha_de_cuidados){: data-umami-event="site-cta-care-cadastro"} e monte a Ficha de cuidados antes da viagem.
 
+Tem hotel, creche ou trabalha como pet sitter? O Cacus Pro, que recebe a ficha pronta do tutor, está em lista de espera: [conheça e entre na lista](/lista-de-espera/?interesse=pro&utm_source=blog&utm_medium=artigo&utm_campaign=ficha_de_cuidados){: data-umami-event="site-cta-pro-lista"}.
+
 ## Em resumo
 
 Antes de reservar, pergunte o que o hotel exige e combine tudo por escrito. Monte a ficha com identificação, vacinas, alimentação, remédios prescritos, rotina, saúde e contatos. E deixe tudo num lugar que não fique em casa quando você viajar.

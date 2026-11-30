@@ -1,11 +1,12 @@
 ---
-title: "Documentos do pet: o que vale em cada situação"
-description: "Consulta, hotel, banho e tosa, pet sitter, viagem de carro, ônibus ou avião e viagem para outro país: quais documentos do seu pet costumam ser pedidos e onde a carteirinha Cacus ajuda."
+title: "Documentos do pet para viajar: atestado, vacina e CVI"
+description: "Vai viajar com o cachorro ou o gato? Veja o atestado de saúde para viajar, a vacina antirrábica e o CVI, e o que hotel, banho e tosa e pet sitter costumam pedir."
+last_modified_at: 2026-11-30
 publico: tutores
 published: true
 ---
 
-Carteira de vacinação, atestado de saúde, RG Animal, CVI: cada situação pede um documento diferente, e quase sempre alguém pergunta na hora errada. Este guia mostra o que costuma ser pedido em cada caso e o que vale de verdade. As regras de viagem vêm das fontes oficiais listadas no fim, consultadas em 6 de novembro de 2026.
+Carteira de vacinação, atestado de saúde, RG Animal, CVI: cada situação pede um documento diferente, e quase sempre alguém pergunta na hora errada. Este guia mostra o que costuma ser pedido em cada caso e o que vale de verdade. As regras de viagem vêm das fontes oficiais listadas no fim, consultadas em 6 de novembro de 2026 e revisadas em 30 de novembro de 2026.
 
 > **Antes de tudo:** a carteirinha Cacus e o RG Animal **não substituem** o atestado de saúde, a carteira de vacinação assinada pelo veterinário nem o CVI em viagem internacional. A Cacus ajuda a organizar e a mostrar os dados do seu pet. **Confira sempre com a companhia, o hotel ou o país de destino antes de viajar.**
 
@@ -46,7 +47,7 @@ Carteira de vacinação, atestado de saúde, RG Animal, CVI: cada situação ped
 
 Não encontramos nas fontes oficiais consultadas um documento exigido só porque o pet viaja de carro. O cuidado aqui é o transporte seguro (caixa ou cinto próprio) e levar a carteira de vacinação, que pode ser pedida no destino.
 
-### De ônibus
+### Viajar de ônibus com o pet
 
 As regras para ônibus mudam conforme o estado e a empresa: em geral pedem **atestado de saúde recente** e **carteira de vacinação com antirrábica**, com limites de peso e de animais por viagem. Os prazos variam (há regras estaduais de 3 a 15 dias para o atestado). **Confirme com a empresa de ônibus antes de comprar a passagem.**
 

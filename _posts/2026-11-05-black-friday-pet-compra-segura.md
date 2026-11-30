@@ -1,10 +1,11 @@
 ---
-title: "Black Friday pet: como comprar com segurança e sem cilada"
-description: "Black Friday 2026 é em 27/11. Veja o que checar antes de comprar para cães e gatos e por que suplemento e remédio pedem o veterinário."
+title: "Compra pet online: como comprar ração, suplemento e remédio com segurança"
+description: "Promoção de ração, suplemento ou remédio para o pet? Veja o que checar na loja antes de comprar e por que suplemento e remédio pedem o veterinário."
+last_modified_at: 2026-11-30
 publico: tutores
 ---
 
-A Black Friday de 2026 cai em **27 de novembro**, e as ofertas para cães e gatos já começam a aparecer. É uma boa época para repor ração, areia e acessórios. Mas, quando o assunto é a saúde do seu pet, o preço baixo é só uma parte da conta. Antes de aproveitar as ofertas de ração, suplemento e remédio, vale uma pausa para checar a loja e conversar com o veterinário.
+Promoção de ração, areia e acessórios aparece o ano todo, e em datas como a Black Friday ela se multiplica. Mas, quando o assunto é a saúde do seu pet, o preço baixo é só uma parte da conta. Antes de aproveitar uma oferta de ração, suplemento ou remédio, vale uma pausa para checar a loja e conversar com o veterinário.
 
 ## Confira a loja antes de olhar o preço
 
@@ -48,6 +49,6 @@ Dose e duração são sempre definidas pelo profissional.
 
 A melhor oferta é a que cuida do seu pet sem atalhos.
 
-> **Na Cacus, estamos preparando a Cacus Store**, com produtos e medicamentos veterinários e acompanhamento de uma responsável técnica veterinária. Enquanto ela não abre, [crie a carteirinha do seu pet no Cacus Care](https://app.cacuspet.com.br/comecar?utm_source=blog&utm_medium=artigo&utm_campaign=cadastro_aberto_nov26){: data-umami-event="site-cta-care-cadastro"}: é grátis e guarda vacinas, remédios e o histórico do pet.
+> **A carteirinha do Cacus Pet Care é grátis.** [Crie a carteirinha do seu pet](https://app.cacuspet.com.br/comecar?utm_source=blog&utm_medium=artigo&utm_campaign=compra_segura){: data-umami-event="site-cta-care-cadastro"} e guarde vacinas, receitas do veterinário e o histórico do pet num lugar só.
 
 <small>Fontes: [Itatiaia, banalização do ômega-3 (17/08/2025)](https://www.itatiaia.com.br/pets-e-animais/banalizacao-do-omega-3-no-cuidado-dos-pets-pode-mascarar-problemas-reais-de-saude/) · [A Gazeta, "5 erros comuns ao medicar seu pet sem orientação" (01/05/2026)](https://www.agazeta.com.br/hz/pet/5-erros-comuns-ao-medicar-seu-pet-sem-orientacao-de-um-medico-veterinario-0526) · [Decreto 7.962/2013](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d7962.htm) · [Código de Defesa do Consumidor](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm)</small>
