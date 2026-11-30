@@ -37,3 +37,7 @@ Página institucional da Cacus Pet (cacuspet.com.br) e o **Blog da Cacus** (cacu
 - Não citar a cidade da sede. Não divulgar o número de vagas do programa de clínicas fundadoras ("restam poucas vagas" é o máximo).
 - Links para produtos: desde 06/11/2026 o cadastro está aberto (Backoffice → `signup_mode = aberto`). Care leva direto a `https://app.cacuspet.com.br/login` com o botão "Criar a carteirinha do meu pet"; Pro segue pela lista de espera, `/lista-de-espera/?perfil=vet&interesse=pro`; sempre com `utm_source`/`utm_medium`/`utm_campaign`; o programa de fundadores segue em `https://pro.cacuspet.com.br/fundadores`; Store `https://cacuspetstore.com.br`. O "Entrar" do cabeçalho ("Já tem conta?") é para quem já tem conta. O layout já coloca a chamada final conforme o `publico`.
 - Imagens: só com direito de uso; salvar em `assets/blog/` e referenciar com caminho absoluto (`/assets/blog/arquivo.jpg`).
+
+## Política de privacidade e termos de uso
+
+`privacidade/` e `termos/` são gerados de `cacus-pet-hub/src/lib/legal.ts` (textos oficiais do ecossistema, os mesmos do Care). Ao mudar lá, rode `node scripts/gerar-legal.mjs ../cacus-pet-hub/src/lib/legal.ts` e publique; não edite as páginas à mão.

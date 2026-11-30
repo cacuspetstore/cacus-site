@@ -14,4 +14,4 @@ feed:
 defaults:
   - scope: { path: "", type: "posts" }
     values: { layout: post, author: "Cacus Pet" }
-exclude: [README.md, LICENSE, node_modules, Gemfile, Gemfile.lock]
+exclude: [README.md, LICENSE, node_modules, Gemfile, Gemfile.lock, scripts]
